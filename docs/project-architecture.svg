@@ -1,27 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="dia" viewBox="0 0 560 440" role="img" aria-label="SmllR and ShareBin services share a key generation service">
+<svg xmlns="http://www.w3.org/2000/svg" class="dia" viewBox="0 0 380 420" role="img" aria-label="SmllR and ShareBin services share a key generation service">
 <style>
-.dia{font-family:ui-sans-serif,system-ui,sans-serif}.dia text{fill:#17181c;font-size:16px;font-weight:500}.dia .lbl-sm{fill:#5f636b;font-family:ui-monospace,monospace;font-size:13px;font-weight:400}.dia .head{font-weight:650;font-size:17px}
+.dia{font-family:ui-sans-serif,system-ui,sans-serif}.dia text{fill:#17181c;font-size:16px;font-weight:500}.dia .lbl-sm{fill:#5f636b;font-family:ui-monospace,monospace;font-size:14px;font-weight:400}.dia .head{font-weight:650;font-size:17px}
 .dia .box{fill:#fff;stroke:#17181c;stroke-width:1.5}.dia .box-soft{fill:#f6f7f8;stroke:#c9ccd1;stroke-width:1.5}.dia .box-accent{fill:#e6f0ff;stroke:#0b6bcb;stroke-width:1.5}.dia .line{fill:none;stroke:#5f636b;stroke-width:1.5}.dia .arrowhead{fill:#5f636b}.dia .dash{stroke-dasharray:5 5}
 @media (prefers-color-scheme:dark){.dia text{fill:#eceef1}.dia .lbl-sm{fill:#9a9fa8}.dia .box{fill:#131417;stroke:#eceef1}.dia .box-soft{fill:#0c0d0f;stroke:#3a3d44}.dia .box-accent{fill:#10233d;stroke:#4b9bff}.dia .line{stroke:#9a9fa8}.dia .arrowhead{fill:#9a9fa8}}
 </style>
 <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path class="arrowhead" d="M0,0 L8,4 L0,8 z"/></marker></defs>
-<rect class="box-soft" x="200" y="10" width="160" height="54" rx="10"/><text x="280" y="43" text-anchor="middle">React front end</text>
-<rect class="box-accent" x="30" y="120" width="190" height="60" rx="10"/><text x="125" y="148" text-anchor="middle">SmllR service</text><text class="lbl-sm" x="125" y="168" text-anchor="middle">Spring Boot</text>
-<rect class="box-accent" x="340" y="120" width="190" height="60" rx="10"/><text x="435" y="148" text-anchor="middle">ShareBin service</text><text class="lbl-sm" x="435" y="168" text-anchor="middle">Spring Boot</text>
-<path class="line" d="M250,64 L160,118" marker-end="url(#a)"/>
-<path class="line" d="M310,64 L400,118" marker-end="url(#a)"/>
-<rect class="box" x="20" y="370" width="100" height="56" rx="10"/><text x="70" y="396" text-anchor="middle">MySQL</text><text class="lbl-sm" x="70" y="416" text-anchor="middle">links</text>
-<rect class="box" x="140" y="370" width="100" height="56" rx="10"/><text x="190" y="396" text-anchor="middle">Redis</text><text class="lbl-sm" x="190" y="416" text-anchor="middle">hot links</text>
-<rect class="box" x="440" y="370" width="100" height="56" rx="10"/><text x="490" y="396" text-anchor="middle">MySQL</text><text class="lbl-sm" x="490" y="416" text-anchor="middle">pastes</text>
-<path class="line" d="M70,180 L70,368" marker-end="url(#a)" marker-start="url(#a)"/>
-<path class="line" d="M160,180 L160,368" marker-end="url(#a)" marker-start="url(#a)"/>
-<path class="line" d="M490,180 L490,368" marker-end="url(#a)" marker-start="url(#a)"/>
-<rect class="box-accent" x="200" y="240" width="240" height="60" rx="10"/><text x="320" y="268" text-anchor="middle">Key generation service</text><text class="lbl-sm" x="320" y="288" text-anchor="middle">Node.js</text>
-<path class="line" d="M200,180 L250,238" marker-end="url(#a)"/>
-<path class="line" d="M390,180 L360,238" marker-end="url(#a)"/>
-<text class="lbl-sm" x="290" y="205" text-anchor="middle">get a key</text>
-<rect class="box" x="246" y="370" width="76" height="56" rx="10"/><text x="284" y="396" text-anchor="middle">Redis</text><text class="lbl-sm" x="284" y="416" text-anchor="middle">ready</text>
-<rect class="box" x="330" y="370" width="102" height="56" rx="10"/><text x="381" y="396" text-anchor="middle">MongoDB</text><text class="lbl-sm" x="381" y="416" text-anchor="middle">all keys</text>
-<path class="line" d="M284,300 L284,368" marker-end="url(#a)" marker-start="url(#a)"/>
-<path class="line" d="M381,300 L381,368" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect class="box-soft" x="110" y="10" width="160" height="46" rx="10"/><text x="190" y="39" text-anchor="middle">React front end</text>
+<rect class="box-accent" x="5" y="110" width="175" height="60" rx="10"/><text x="92.5" y="138" text-anchor="middle">SmllR</text><text class="lbl-sm" x="92.5" y="158" text-anchor="middle">Spring Boot</text>
+<rect class="box-accent" x="200" y="110" width="175" height="60" rx="10"/><text x="287.5" y="138" text-anchor="middle">ShareBin</text><text class="lbl-sm" x="287.5" y="158" text-anchor="middle">Spring Boot</text>
+<path class="line" d="M160,56 L110,108" marker-end="url(#a)"/>
+<path class="line" d="M220,56 L270,108" marker-end="url(#a)"/>
+<rect class="box-accent" x="75" y="230" width="230" height="60" rx="10"/><text x="190" y="258" text-anchor="middle">Key generation</text><text class="lbl-sm" x="190" y="278" text-anchor="middle">Node.js</text>
+<path class="line" d="M130,170 L160,228" marker-end="url(#a)"/>
+<path class="line" d="M250,170 L220,228" marker-end="url(#a)"/>
+<text class="lbl-sm" x="190" y="204" text-anchor="middle">keys</text>
+<rect class="box" x="5" y="350" width="118" height="60" rx="10"/><text x="64" y="378" text-anchor="middle">Links</text><text class="lbl-sm" x="64" y="398" text-anchor="middle">MySQL, Redis</text>
+<rect class="box" x="131" y="350" width="118" height="60" rx="10"/><text x="190" y="378" text-anchor="middle">Keys</text><text class="lbl-sm" x="190" y="398" text-anchor="middle">MongoDB,Redis</text>
+<rect class="box" x="257" y="350" width="118" height="60" rx="10"/><text x="316" y="378" text-anchor="middle">Pastes</text><text class="lbl-sm" x="316" y="398" text-anchor="middle">MySQL</text>
+<path class="line" d="M40,170 L40,348" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="line" d="M190,290 L190,348" marker-end="url(#a)" marker-start="url(#a)"/>
+<path class="line" d="M340,170 L340,348" marker-end="url(#a)" marker-start="url(#a)"/>
 </svg>
